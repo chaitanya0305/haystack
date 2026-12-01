@@ -1,13 +1,13 @@
 # Repository Coverage
 
-[Full report](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
+[Full report](https://htmlpreview.github.io/?https://github.com/chaitanya0305/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
 
 | Name                                                                       |    Stmts |     Miss |   Cover |   Missing |
 |--------------------------------------------------------------------------- | -------: | -------: | ------: | --------: |
 | haystack/\_\_init\_\_.py                                                   |       11 |        0 |    100% |           |
 | haystack/components/\_\_init\_\_.py                                        |        0 |        0 |    100% |           |
 | haystack/components/agents/\_\_init\_\_.py                                 |        5 |        0 |    100% |           |
-| haystack/components/agents/agent.py                                        |      409 |        2 |     99% |  220, 843 |
+| haystack/components/agents/agent.py                                        |      409 |        2 |     99% |  220, 845 |
 | haystack/components/agents/state/\_\_init\_\_.py                           |        5 |        0 |    100% |           |
 | haystack/components/agents/state/state.py                                  |       77 |        2 |     97% |    76, 80 |
 | haystack/components/agents/state/state\_utils.py                           |       18 |        0 |    100% |           |
@@ -22,7 +22,7 @@
 | haystack/components/classifiers/\_\_init\_\_.py                            |        5 |        0 |    100% |           |
 | haystack/components/classifiers/openai\_decisions\_document\_classifier.py |      124 |        0 |    100% |           |
 | haystack/components/converters/\_\_init\_\_.py                             |        5 |        0 |    100% |           |
-| haystack/components/converters/csv.py                                      |       87 |        4 |     95% |162-163, 190-191 |
+| haystack/components/converters/csv.py                                      |       89 |        4 |     96% |168-169, 196-197 |
 | haystack/components/converters/docx.py                                     |      193 |        1 |     99% |       267 |
 | haystack/components/converters/file\_to\_file\_content.py                  |       39 |        0 |    100% |           |
 | haystack/components/converters/html.py                                     |       54 |        0 |    100% |           |
@@ -38,7 +38,7 @@
 | haystack/components/converters/multi\_file\_converter.py                   |       50 |        0 |    100% |           |
 | haystack/components/converters/output\_adapter.py                          |       71 |        1 |     99% |       133 |
 | haystack/components/converters/pdfminer.py                                 |      105 |        0 |    100% |           |
-| haystack/components/converters/pptx.py                                     |       96 |        2 |     98% |   106-107 |
+| haystack/components/converters/pptx.py                                     |      107 |        3 |     97% |121-122, 140 |
 | haystack/components/converters/pypdf.py                                    |      103 |        6 |     94% |192, 209-211, 267-271 |
 | haystack/components/converters/txt.py                                      |       34 |        3 |     91% |     88-92 |
 | haystack/components/converters/utils.py                                    |       37 |        0 |    100% |           |
@@ -78,7 +78,7 @@
 | haystack/components/generators/chat/fallback.py                            |      102 |        0 |    100% |           |
 | haystack/components/generators/chat/llm.py                                 |       40 |        1 |     98% |       123 |
 | haystack/components/generators/chat/mock.py                                |      154 |        0 |    100% |           |
-| haystack/components/generators/chat/openai.py                              |      257 |        4 |     98% |489, 557, 773, 875 |
+| haystack/components/generators/chat/openai.py                              |      257 |        4 |     98% |491, 559, 775, 877 |
 | haystack/components/generators/chat/openai\_responses.py                   |      448 |       25 |     94% |324, 449, 532, 549, 587, 612, 665-674, 764, 780-789, 805, 1015-1016, 1055, 1149, 1172, 1191 |
 | haystack/components/generators/chat/types/\_\_init\_\_.py                  |        2 |        0 |    100% |           |
 | haystack/components/generators/chat/types/protocol.py                      |        4 |        0 |    100% |           |
@@ -94,12 +94,12 @@
 | haystack/components/preprocessors/\_page\_numbers.py                       |        9 |        1 |     89% |        29 |
 | haystack/components/preprocessors/csv\_document\_cleaner.py                |       65 |        0 |    100% |           |
 | haystack/components/preprocessors/csv\_document\_splitter.py               |      108 |        4 |     96% |130, 133, 144-148 |
-| haystack/components/preprocessors/document\_cleaner.py                     |      129 |        1 |     99% |       109 |
+| haystack/components/preprocessors/document\_cleaner.py                     |      130 |        1 |     99% |       109 |
 | haystack/components/preprocessors/document\_preprocessor.py                |       51 |        2 |     96% |  189, 229 |
 | haystack/components/preprocessors/document\_splitter.py                    |      280 |        1 |     99% |       214 |
 | haystack/components/preprocessors/embedding\_based\_document\_splitter.py  |      230 |       12 |     95% |300-301, 432, 484-496, 514, 531, 600-601 |
 | haystack/components/preprocessors/hierarchical\_document\_splitter.py      |       70 |        0 |    100% |           |
-| haystack/components/preprocessors/markdown\_header\_splitter.py            |      176 |        6 |     97% |297-298, 313-314, 378, 445 |
+| haystack/components/preprocessors/markdown\_header\_splitter.py            |      184 |        6 |     97% |293-294, 309-310, 374, 442 |
 | haystack/components/preprocessors/python\_code\_splitter.py                |      314 |       14 |     96% |153, 170, 198, 205, 303, 331-333, 435-437, 439, 552, 632 |
 | haystack/components/preprocessors/recursive\_splitter.py                   |      269 |       20 |     93% |171-174, 215-217, 256-258, 271-273, 310, 350, 484, 490-493 |
 | haystack/components/preprocessors/sentence\_tokenizer.py                   |       95 |        2 |     98% |     97-98 |
@@ -126,7 +126,7 @@
 | haystack/components/retrievers/types/\_\_init\_\_.py                       |        2 |        0 |    100% |           |
 | haystack/components/retrievers/types/protocol.py                           |        5 |        0 |    100% |           |
 | haystack/components/routers/\_\_init\_\_.py                                |        5 |        0 |    100% |           |
-| haystack/components/routers/conditional\_router.py                         |      178 |        8 |     96% |483-484, 520, 538, 580, 598, 608, 620 |
+| haystack/components/routers/conditional\_router.py                         |      182 |        8 |     96% |488-489, 525, 543, 585, 603, 613, 625 |
 | haystack/components/routers/document\_length\_router.py                    |       15 |        0 |    100% |           |
 | haystack/components/routers/document\_type\_router.py                      |       48 |        0 |    100% |           |
 | haystack/components/routers/file\_type\_router.py                          |       78 |        6 |     92% |   197-202 |
@@ -147,12 +147,12 @@
 | haystack/core/component/types.py                                           |       42 |        3 |     93% |     88-90 |
 | haystack/core/errors.py                                                    |       72 |       10 |     86% |60-67, 127, 142-144, 151-153, 166 |
 | haystack/core/pipeline/\_\_init\_\_.py                                     |        2 |        0 |    100% |           |
-| haystack/core/pipeline/base.py                                             |      653 |       30 |     95% |283-284, 288, 503, 723, 760-770, 960, 1028, 1614, 1781, 1785, 1842-1848, 1860-1868 |
+| haystack/core/pipeline/base.py                                             |      658 |       30 |     95% |290-291, 295, 510, 730, 767-777, 967, 1035, 1623, 1790, 1794, 1851-1857, 1869-1877 |
 | haystack/core/pipeline/breakpoint.py                                       |      110 |       11 |     90% |52, 71, 90, 98, 125-130, 198 |
 | haystack/core/pipeline/component\_checks.py                                |       66 |        0 |    100% |           |
 | haystack/core/pipeline/descriptions.py                                     |        6 |        0 |    100% |           |
 | haystack/core/pipeline/draw.py                                             |      193 |       15 |     92% |148, 151, 154, 156, 164, 168-175, 302, 312 |
-| haystack/core/pipeline/pipeline.py                                         |      331 |        9 |     97% |174, 181, 427, 570, 605, 968, 973, 1009, 1085 |
+| haystack/core/pipeline/pipeline.py                                         |      328 |        9 |     97% |174, 181, 427, 568, 603, 966, 971, 1005, 1081 |
 | haystack/core/pipeline/utils.py                                            |       74 |        1 |     99% |       215 |
 | haystack/core/serialization.py                                             |      129 |        6 |     95% |76, 100, 247, 334, 350-351 |
 | haystack/core/serialization\_security.py                                   |      135 |        0 |    100% |           |
@@ -279,7 +279,7 @@
 | haystack/utils/type\_serialization.py                                      |      144 |        6 |     96% |106, 108, 260-261, 269, 285 |
 | haystack/utils/url\_validation.py                                          |        4 |        0 |    100% |           |
 | haystack/version.py                                                        |        5 |        2 |     60% |      9-10 |
-| **TOTAL**                                                                  | **19070** |  **609** | **97%** |           |
+| **TOTAL**                                                                  | **19098** |  **610** | **97%** |           |
 
 
 ## Setup coverage badge
@@ -288,20 +288,20 @@ Below are examples of the badges you can use in your main branch `README` file.
 
 ### Direct image
 
-[![Coverage badge](https://raw.githubusercontent.com/deepset-ai/haystack/python-coverage-comment-action-data/badge.svg)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
+[![Coverage badge](https://raw.githubusercontent.com/chaitanya0305/haystack/python-coverage-comment-action-data/badge.svg)](https://htmlpreview.github.io/?https://github.com/chaitanya0305/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
 
 This is the one to use if your repository is private or if you don't want to customize anything.
 
 ### [Shields.io](https://shields.io) Json Endpoint
 
-[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/deepset-ai/haystack/python-coverage-comment-action-data/endpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/chaitanya0305/haystack/python-coverage-comment-action-data/endpoint.json)](https://htmlpreview.github.io/?https://github.com/chaitanya0305/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
 
 Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
 It won't work with private repositories. It won't be refreshed more than once per five minutes.
 
 ### [Shields.io](https://shields.io) Dynamic Badge
 
-[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdeepset-ai%2Fhaystack%2Fpython-coverage-comment-action-data%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fchaitanya0305%2Fhaystack%2Fpython-coverage-comment-action-data%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/chaitanya0305/haystack/blob/python-coverage-comment-action-data/htmlcov/index.html)
 
 This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
 
